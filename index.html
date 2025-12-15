@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <title>السوق الصغير</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>السوق الصغير 🛒</h1>
+        <div class="buttons-ul">
+            <button id="basket-btn">
+                🛒
+                <span class="count" id="basket-count">0</span>
+            </button>
+            <button id="fav-btn">
+                <i class="fa-regular fa-heart" id="fa-heart"></i>
+                <span class="count" id="fav-count">0</span>
+            </button>
+        </div>
+    </header>
+
+    <div class="layout">
+        <aside class="sidebar">
+            <h2>التصنيفات</h2>
+            <ul>
+                <li>جميع المنتجات</li>
+                <li>إلكترونيات</li>
+                <li>ملابس</li>
+                <li>أحذية</li>
+            </ul>
+        </aside>
+
+        <main class="products" id="products"></main>
+
+        <aside id="fav-sidebar">
+            <button class="close">X</button>
+            <div class="container"></div>
+        </aside>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
